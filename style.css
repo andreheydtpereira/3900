@@ -1,0 +1,1251 @@
+*{box-sizing:border-box}
+:root{--panel:#0d2c6c;--panel2:#163a85;--line:#2952a3;--accent:#7ab0ff;--text:#fff;--muted:#c8d9ff}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:linear-gradient(180deg,#061b44 0%,#08265b 100%);color:var(--text)}
+.hidden{display:none!important}
+.auth-wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:18px}
+.auth-card,.module-panel,.list-item,.kpi,.carousel .item,.step-card,.material-row,.material-added,.config-card,.user-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;box-shadow:0 8px 28px rgba(0,0,0,.18)}
+.auth-card{width:min(560px,100%);padding:18px}
+.auth-logo{max-width:280px;width:100%;display:block;margin:0 auto 12px;border-radius:16px}
+.auth-tabs{display:flex;gap:8px;margin:10px 0}
+.auth-tabs button{flex:1}
+.auth-tabs button.active{outline:2px solid var(--accent)}
+.auth-msg-box{min-height:52px;margin:8px 0 10px;font-size:14px;line-height:1.35}
+.auth-error{color:#ffd1d1;background:rgba(122,31,42,.22);border:1px solid rgba(179,59,74,.65);padding:10px 12px;border-radius:12px}
+.auth-ok{color:#d7ffe1;background:rgba(32,104,66,.22);border:1px solid rgba(87,181,120,.55);padding:10px 12px;border-radius:12px}
+.auth-loading{color:#d7ffe1;background:rgba(32,104,66,.22);border:1px solid rgba(87,181,120,.55);padding:10px 12px;border-radius:12px}
+input,select,textarea,button{width:100%;border:1px solid var(--line);background:#10265c;color:var(--text);padding:12px;border-radius:12px;margin:6px 0}
+button{cursor:pointer;background:linear-gradient(135deg,#24468f,#5d89ff)}
+.small-btn{width:auto;display:inline-block;padding:10px 14px}
+.secondary{background:linear-gradient(135deg,#183565,#32579f)}
+.action-danger{background:linear-gradient(135deg,#7a1f2a,#b33b4a)}
+#topo img{width:100%;display:block}
+.header-meta{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px 0}
+.header-meta.home-clean{display:none!important}
+#cardCentral{padding:14px;padding-bottom:132px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:12px}
+.kpi{padding:14px}.kpi .num{font-size:28px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.grid-3{display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.module-panel{padding:14px;margin-bottom:12px}
+.list-item{padding:12px;margin:8px 0}
+.badge{display:inline-block;background:var(--panel2);padding:5px 8px;border-radius:999px;margin:4px 6px 0 0;font-size:12px}
+.muted{color:var(--muted);font-size:13px}
+.section-title{font-size:18px;font-weight:700;margin:8px 0 4px}
+.hint{font-size:12px;color:#9fb3e6;margin-top:-2px;margin-bottom:10px;padding-left:4px}
+textarea{min-height:110px;resize:vertical}
+.step-card{padding:14px;margin-bottom:12px}.step-head{display:flex;align-items:center;gap:10px;margin-bottom:8px}.step-num{width:30px;height:30px;border-radius:999px;background:var(--panel2);display:flex;align-items:center;justify-content:center;font-weight:700}
+.progress-wrap{margin-bottom:12px}.progress-bar{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}.progress-step{padding:8px 6px;border:1px solid var(--line);border-radius:12px;text-align:center;font-size:11px;background:#10265c}
+.material-row,.material-added{padding:12px;margin:8px 0}
+.material-code{font-weight:700}
+.material-desc{display:block;color:#d7e5ff;margin-top:4px}
+.material-meta{font-size:12px;color:#9fb3e6;margin-top:6px}
+.qty-box{max-width:120px}
+.carousel-wrap{position:fixed;left:0;right:0;bottom:0;padding:10px;background:rgba(6,27,68,.96);border-top:1px solid var(--line)}
+.carousel-arrows{pointer-events:none;position:absolute;left:0;right:0;bottom:54px;display:flex;justify-content:space-between;padding:0 8px;z-index:2}
+.carousel-arrow{width:28px;height:28px;border-radius:999px;background:rgba(16,38,92,.8);border:1px solid var(--line);color:#9fb3e6;display:flex;align-items:center;justify-content:center;font-size:18px;opacity:.75}
+.carousel{display:flex;overflow-x:auto;gap:12px;padding:6px 26px;background:transparent;scroll-snap-type:x mandatory;scroll-padding:26px}
+.carousel::-webkit-scrollbar{display:none}
+.carousel .item{min-width:98px;height:98px;display:flex;align-items:center;justify-content:center;padding:0;scroll-snap-align:center;transition:transform .2s ease, box-shadow .2s ease, outline .2s ease}
+.carousel .item img{width:100%;height:100%;object-fit:cover;border-radius:18px;display:block}
+.carousel .item.active{outline:2px solid var(--accent);transform:scale(1.08);box-shadow:0 0 18px rgba(122,176,255,.35)}
+.home-hero{margin-bottom:12px}.home-hero img{width:100%;display:block;border-radius:20px}
+.user-grid,.config-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.user-card,.config-card{padding:14px}
+.user-meta{font-size:12px;color:#9fb3e6;margin-top:6px}
+.inline-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(max-width:760px){.grid,.kpis,.progress-bar,.grid-3,.user-grid,.config-grid,.inline-form{grid-template-columns:1fr}}
+
+.auth-pane{display:block}
+.auth-pane.hidden{display:none!important}
+
+#loginPane.hidden,#cadastroPane.hidden{display:none!important}
+#loginPane:not(.hidden),#cadastroPane:not(.hidden){display:block!important}
+
+.auth-msg-box{min-height:44px}
+
+.auth-wrap{background:radial-gradient(circle at top,#0b2f75 0%,#061b44 55%,#051537 100%)}
+.auth-card{max-width:460px;padding:20px 18px}
+.auth-logo{max-width:230px;width:100%;display:block;margin:4px auto 14px;border-radius:14px}
+.auth-tabs{margin:6px 0 14px}
+.auth-tabs button{padding:11px 10px;font-weight:700}
+#loginPane input,#cadastroPane input,#cadastroPane select,#loginPane button,#cadastroPane button{margin:7px 0}
+.auth-msg-box{min-height:44px}
+.home-hero{display:flex;justify-content:center;align-items:center;padding:26px 10px 8px}
+.home-hero img{max-width:260px;width:100%;border-radius:18px}
+.module-panel,.step-card,.config-card,.user-card,.list-item,.kpi{box-shadow:0 8px 22px rgba(0,0,0,.16)}
+.carousel-wrap{backdrop-filter:blur(6px)}
+
+.auth-logo{max-width:260px !important;width:100% !important;height:150px !important;object-fit:cover !important;object-position:top center !important;display:block !important;margin:6px auto 14px !important;border-radius:16px !important}
+
+.auth-logo{
+  max-width:300px !important;
+  width:100% !important;
+  height:auto !important;
+  object-fit:contain !important;
+  object-position:center !important;
+  display:block !important;
+  margin:6px auto 14px !important;
+  border-radius:16px !important;
+}
+.home-hero img{
+  max-width:360px !important;
+  width:100% !important;
+  height:auto !important;
+  object-fit:contain !important;
+}
+
+.auth-tabs{grid-template-columns:1fr !important; display:grid !important}
+
+
+.opening-screen{
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:0;
+  margin:0;
+}
+
+.opening-image{
+  width:100%;
+  max-width:100%;
+  display:block;
+  border-radius:26px;
+  object-fit:cover;
+  box-shadow:0 10px 28px rgba(0,0,0,.28);
+}
+
+#cardCentral{
+  min-height:52vh;
+}
+
+.home-hero{
+  padding:10px 0 0;
+}
+
+.home-hero img{
+  max-width:92%;
+  border-radius:24px;
+}
+
+
+
+
+/* V37.0 — carrossel enxuto fixo inferior */
+.carousel-wrap{
+  position: fixed !important;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 50;
+  padding: 0 0 calc(env(safe-area-inset-bottom, 0px) + 2px);
+  margin: 0;
+  background: transparent;
+  border-top: none;
+  box-shadow: none;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+#menuCarousel,
+.menu-carousel{
+  display: flex;
+  align-items: flex-end;
+  gap: 0;
+  padding: 0 6px;
+  margin: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  pointer-events: auto;
+  background: linear-gradient(
+    to top,
+    rgba(3,12,42,0.82) 0%,
+    rgba(6,18,60,0.42) 55%,
+    rgba(6,18,60,0) 100%
+  );
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+}
+
+.carousel-wrap::after{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -38%;
+  width: 24%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 6;
+  background: linear-gradient(
+    115deg,
+    rgba(255,255,255,0) 0%,
+    rgba(255,255,255,0.03) 18%,
+    rgba(255,255,255,0.12) 38%,
+    rgba(255,255,255,0.24) 50%,
+    rgba(255,255,255,0.12) 62%,
+    rgba(255,255,255,0.03) 82%,
+    rgba(255,255,255,0) 100%
+  );
+  transform: skewX(-18deg);
+  animation: carouselShineSoft 7s ease-in-out infinite;
+  opacity: 0;
+}
+
+@keyframes carouselShineSoft{
+  0%{ left: -38%; opacity: 0; }
+  8%{ opacity: 1; }
+  30%{ left: 118%; opacity: 1; }
+  31%{ opacity: 0; }
+  100%{ left: 118%; opacity: 0; }
+}
+
+.menu-carousel .item,
+#menuCarousel .item{
+  position: relative;
+  overflow: hidden;
+  transition: transform .18s ease, filter .18s ease, box-shadow .18s ease;
+}
+
+.menu-carousel .item.active,
+#menuCarousel .item.active{
+  transform: translateY(-2px);
+}
+
+body{
+  padding-bottom: 132px !important;
+}
+
+#appView,
+#cardCentral,
+.app-shell,
+main,
+.content-wrap{
+  padding-bottom: 132px !important;
+}
+
+
+/* V37.1 — início colado ao carrossel + ícones maiores */
+body{
+  padding-bottom: 148px !important;
+}
+
+#appView,
+#cardCentral,
+.app-shell,
+main,
+.content-wrap{
+  padding-bottom: 148px !important;
+}
+
+.opening-screen{
+  width: 100%;
+  min-height: auto !important;
+  height: auto !important;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.opening-image{
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  display: block;
+  object-fit: cover !important;
+  margin: 0 !important;
+  border-radius: 28px 28px 0 0 !important;
+  box-shadow: none !important;
+}
+
+#cardCentral{
+  min-height: auto !important;
+}
+
+.carousel-wrap{
+  padding-top: 0 !important;
+}
+
+#menuCarousel,
+.menu-carousel{
+  align-items: stretch !important;
+  padding: 0 4px !important;
+}
+
+#menuCarousel .item,
+.menu-carousel .item{
+  width: 126px !important;
+  min-width: 126px !important;
+  height: 126px !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#menuCarousel .item img,
+.menu-carousel .item img{
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  display: block;
+}
+
+
+/* V37.3 — Premium UI */
+html, body{
+  height: 100%;
+}
+
+body.inicio-fixo{
+  overflow: hidden !important;
+}
+
+body.inicio-fixo #appView{
+  height: 100vh;
+  overflow: hidden !important;
+}
+
+body.inicio-fixo #cardCentral{
+  height: calc(100vh - 142px) !important;
+  min-height: calc(100vh - 142px) !important;
+  overflow: hidden !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+body.inicio-fixo .premium-opening{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+body.inicio-fixo .opening-frame{
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  border-radius: 26px 26px 0 0;
+  box-shadow:
+    inset 0 0 0 1px rgba(142, 187, 255, 0.20),
+    0 0 40px rgba(18, 62, 170, 0.18);
+  background: linear-gradient(180deg, rgba(10,28,88,0.26), rgba(4,15,50,0.12));
+}
+
+body.inicio-fixo .opening-frame::after{
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at top center, rgba(255,255,255,0.10), transparent 28%),
+    linear-gradient(180deg, rgba(255,255,255,0.04), transparent 16%, transparent 84%, rgba(255,255,255,0.03));
+  mix-blend-mode: screen;
+}
+
+body.inicio-fixo .premium-image,
+body.inicio-fixo .opening-image{
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+  object-fit: cover !important;
+  object-position: center center;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  transform: scale(1.015);
+}
+
+body.inicio-fixo .carousel-wrap{
+  position: fixed !important;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 60;
+}
+
+body.inicio-fixo #menuCarousel,
+body.inicio-fixo .menu-carousel{
+  padding: 0 6px !important;
+}
+
+body.inicio-fixo #menuCarousel .item,
+body.inicio-fixo .menu-carousel .item{
+  width: 132px !important;
+  min-width: 132px !important;
+  height: 132px !important;
+}
+
+body.inicio-fixo #menuCarousel .item img,
+body.inicio-fixo .menu-carousel .item img{
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+}
+
+body:not(.inicio-fixo){
+  overflow-x: hidden;
+}
+
+
+
+
+
+
+/* V37.6 — botões grandes, 4 na tela, sem bordas adicionais */
+body.inicio-fixo .carousel-wrap{
+  position: fixed !important;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 60;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  overflow: hidden !important;
+}
+
+body.inicio-fixo .carousel-wrap::after{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -22%;
+  width: 16%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 5;
+  background: linear-gradient(
+    115deg,
+    rgba(255,255,255,0) 0%,
+    rgba(255,255,255,0.05) 20%,
+    rgba(255,255,255,0.18) 50%,
+    rgba(255,255,255,0.05) 80%,
+    rgba(255,255,255,0) 100%
+  );
+  transform: skewX(-18deg);
+  animation: carouselShineSoftV376 6.2s ease-in-out infinite;
+  opacity: 0;
+}
+
+@keyframes carouselShineSoftV376{
+  0%{ left: -22%; opacity: 0; }
+  10%{ opacity: 1; }
+  36%{ left: 106%; opacity: 1; }
+  37%{ opacity: 0; }
+  100%{ left: 106%; opacity: 0; }
+}
+
+body.inicio-fixo #menuCarousel,
+body.inicio-fixo .menu-carousel{
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  width: 100% !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  gap: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+body.inicio-fixo #menuCarousel::-webkit-scrollbar,
+body.inicio-fixo .menu-carousel::-webkit-scrollbar{
+  display: none;
+}
+
+body.inicio-fixo #menuCarousel .item,
+body.inicio-fixo .menu-carousel .item{
+  flex: 0 0 25% !important;
+  max-width: 25% !important;
+  min-width: 25% !important;
+  aspect-ratio: 1 / 1 !important;
+  height: auto !important;
+  display: flex !important;
+  align-items: stretch !important;
+  justify-content: stretch !important;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  transform: none !important;
+  transition: transform .18s ease, filter .18s ease;
+}
+
+body.inicio-fixo #menuCarousel .item.active,
+body.inicio-fixo .menu-carousel .item.active,
+body.inicio-fixo #menuCarousel .item.scroll-active,
+body.inicio-fixo .menu-carousel .item.scroll-active{
+  transform: none !important;
+}
+
+body.inicio-fixo #menuCarousel .item img,
+body.inicio-fixo .menu-carousel .item img{
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  filter: none !important;
+  transform: none !important;
+}
+
+body.inicio-fixo #cardCentral{
+  height: calc(100vh - 132px) !important;
+  min-height: calc(100vh - 132px) !important;
+  padding-bottom: 0 !important;
+}
+
+body.inicio-fixo .opening-frame{
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+
+body.inicio-fixo .premium-image,
+body.inicio-fixo .opening-image{
+  border-radius: 0 !important;
+}
+
+
+/* V37.7 — base limpa do carrossel */
+#appView .carousel-arrows{
+  display: none !important;
+}
+
+body.inicio-fixo{
+  overflow: hidden !important;
+}
+
+body.inicio-fixo #cardCentral{
+  height: calc(100vh - 124px) !important;
+  min-height: calc(100vh - 124px) !important;
+  overflow: hidden !important;
+  padding: 0 !important;
+}
+
+body.inicio-fixo .opening-screen,
+body.inicio-fixo .premium-opening{
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: flex !important;
+  align-items: stretch !important;
+  justify-content: stretch !important;
+}
+
+body.inicio-fixo .opening-frame{
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  overflow: hidden !important;
+}
+
+body.inicio-fixo .opening-image,
+body.inicio-fixo .premium-image{
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: block !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+#appView .carousel-wrap{
+  position: fixed !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  z-index: 80 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+}
+
+#appView .carousel-wrap::before,
+#appView .carousel-wrap::after{
+  pointer-events: none !important;
+}
+
+#appView #menuCarousel.bottom-nav{
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  gap: 0 !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  scroll-snap-type: x mandatory !important;
+  scroll-behavior: smooth !important;
+  -webkit-overflow-scrolling: touch !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  pointer-events: auto !important;
+}
+
+#appView #menuCarousel.bottom-nav::-webkit-scrollbar{
+  display: none !important;
+}
+
+#appView #menuCarousel.bottom-nav .item{
+  flex: 0 0 25% !important;
+  width: 25% !important;
+  min-width: 25% !important;
+  max-width: 25% !important;
+  aspect-ratio: 1 / 1 !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: flex !important;
+  align-items: stretch !important;
+  justify-content: stretch !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  outline: none !important;
+  scroll-snap-align: start !important;
+  scroll-snap-stop: always !important;
+  transform: none !important;
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+#appView #menuCarousel.bottom-nav .item.active{
+  outline: none !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+#appView #menuCarousel.bottom-nav .item img{
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  outline: none !important;
+  filter: none !important;
+  transform: none !important;
+}
+
+/* glow ativo sutil sem criar segunda borda */
+#appView #menuCarousel.bottom-nav .item.active img{
+  filter: drop-shadow(0 0 10px rgba(132,190,255,.22)) !important;
+}
+
+/* reflexo premium */
+#appView .carousel-wrap::after{
+  content: "" !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: -18% !important;
+  width: 14% !important;
+  height: 100% !important;
+  z-index: 3 !important;
+  background: linear-gradient(
+    115deg,
+    rgba(255,255,255,0) 0%,
+    rgba(255,255,255,0.04) 25%,
+    rgba(255,255,255,0.16) 50%,
+    rgba(255,255,255,0.04) 75%,
+    rgba(255,255,255,0) 100%
+  ) !important;
+  transform: skewX(-18deg) !important;
+  animation: v377shine 6s ease-in-out infinite !important;
+  opacity: 0 !important;
+}
+
+@keyframes v377shine{
+  0%{ left: -18%; opacity: 0; }
+  10%{ opacity: 1; }
+  38%{ left: 104%; opacity: 1; }
+  39%{ opacity: 0; }
+  100%{ left: 104%; opacity: 0; }
+}
+
+
+/* V37.8 — topo com altura uniforme + carrossel premium refinado */
+#topo{
+  position: relative;
+}
+
+#topImage{
+  width: 100% !important;
+  height: clamp(108px, 16vw, 138px) !important;
+  display: block !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+}
+
+.header-meta{
+  display: none !important;
+}
+
+/* início continua sem topo */
+body.inicio-fixo #topImage{
+  display: none !important;
+}
+
+/* conteúdo padrão não deve ficar comprimido */
+body:not(.inicio-fixo) #cardCentral{
+  padding-top: 14px !important;
+  padding-bottom: 126px !important;
+}
+
+/* carrossel refinado */
+#appView .carousel-wrap{
+  background: linear-gradient(
+    to top,
+    rgba(2, 10, 34, 0.92) 0%,
+    rgba(4, 16, 52, 0.72) 48%,
+    rgba(4, 16, 52, 0.00) 100%
+  ) !important;
+  box-shadow: 0 -10px 28px rgba(0,0,0,0.18) !important;
+}
+
+#appView .carousel-wrap::after{
+  content: "" !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: -16% !important;
+  width: 13% !important;
+  height: 100% !important;
+  z-index: 3 !important;
+  background: linear-gradient(
+    115deg,
+    rgba(255,255,255,0) 0%,
+    rgba(255,255,255,0.05) 20%,
+    rgba(255,255,255,0.18) 50%,
+    rgba(255,255,255,0.05) 80%,
+    rgba(255,255,255,0) 100%
+  ) !important;
+  transform: skewX(-18deg) !important;
+  animation: v378shine 6.4s ease-in-out infinite !important;
+  opacity: 0 !important;
+}
+
+@keyframes v378shine{
+  0%{ left: -16%; opacity: 0; }
+  10%{ opacity: 1; }
+  38%{ left: 103%; opacity: 1; }
+  39%{ opacity: 0; }
+  100%{ left: 103%; opacity: 0; }
+}
+
+#appView #menuCarousel.bottom-nav{
+  padding: 0 2px !important;
+}
+
+#appView #menuCarousel.bottom-nav .item{
+  transition: transform .18s ease, filter .18s ease, opacity .18s ease !important;
+}
+
+#appView #menuCarousel.bottom-nav .item img{
+  object-fit: contain !important;
+  filter: brightness(0.88) !important;
+  transition: transform .18s ease, filter .18s ease, opacity .18s ease !important;
+}
+
+#appView #menuCarousel.bottom-nav .item.active img{
+  filter:
+    brightness(1.08)
+    drop-shadow(0 0 10px rgba(124, 187, 255, .28))
+    drop-shadow(0 0 18px rgba(89, 143, 255, .18)) !important;
+  transform: scale(1.035) !important;
+}
+
+#appView #menuCarousel.bottom-nav .item:not(.active) img{
+  opacity: .92 !important;
+}
+
+#appView #menuCarousel.bottom-nav .item:hover img{
+  transform: scale(1.02) !important;
+}
+
+/* mantém 4 botões visíveis e todos iguais */
+#appView #menuCarousel.bottom-nav .item{
+  flex: 0 0 25% !important;
+  width: 25% !important;
+  min-width: 25% !important;
+  max-width: 25% !important;
+}
+
+
+/* V38.2 — UI nível aplicativo real */
+body.app-premium-ui{
+  -webkit-tap-highlight-color: transparent;
+}
+
+#topImage{
+  transition: opacity .22s ease, transform .22s ease;
+}
+
+#topImage.top-fade-out{
+  opacity: .06 !important;
+  transform: translateY(-8px) scale(.985);
+}
+
+#topImage.top-fade-in{
+  opacity: 1 !important;
+  transform: translateY(0) scale(1);
+}
+
+#cardCentral{
+  transition: opacity .18s ease, transform .18s ease;
+}
+
+#cardCentral.content-fade-out{
+  opacity: .06;
+  transform: translateY(10px);
+}
+
+.enter-cascade{
+  opacity: 0;
+  transform: translateY(18px) scale(.985);
+  animation: enterCascadeV382 .34s ease forwards;
+}
+
+@keyframes enterCascadeV382{
+  to{
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* topo padronizado */
+#topImage{
+  width: 100% !important;
+  height: clamp(112px, 16vw, 136px) !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  display: block;
+}
+
+/* hero da visão geral */
+.hero-card{
+  border-radius: 26px;
+  overflow: hidden;
+  background: linear-gradient(180deg, rgba(14,36,104,.42), rgba(8,20,64,.34));
+  box-shadow: 0 12px 30px rgba(0,0,0,.16), inset 0 0 0 1px rgba(138,180,255,.12);
+}
+.hero-card img{
+  width: 100%;
+  display: block;
+}
+
+/* carrossel premium */
+#appView .carousel-wrap{
+  position: fixed !important;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 90;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: linear-gradient(to top, rgba(3,10,32,.96) 0%, rgba(4,17,58,.88) 56%, rgba(4,17,58,0) 100%) !important;
+  box-shadow: 0 -12px 32px rgba(0,0,0,.24) !important;
+  overflow: hidden !important;
+}
+
+#appView .carousel-wrap::after{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -18%;
+  width: 14%;
+  height: 100%;
+  z-index: 3;
+  pointer-events: none;
+  background: linear-gradient(115deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.04) 24%, rgba(255,255,255,.18) 50%, rgba(255,255,255,.04) 76%, rgba(255,255,255,0) 100%);
+  transform: skewX(-18deg);
+  animation: premiumShineV382 6.2s ease-in-out infinite;
+  opacity: 0;
+}
+
+@keyframes premiumShineV382{
+  0%{ left:-18%; opacity:0; }
+  10%{ opacity:1; }
+  36%{ left:104%; opacity:1; }
+  38%{ opacity:0; }
+  100%{ left:104%; opacity:0; }
+}
+
+#appView #menuCarousel.premium-nav{
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  width: 100% !important;
+  gap: 0 !important;
+  padding: 0 2px !important;
+  margin: 0 !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  scroll-snap-type: x mandatory !important;
+  scroll-behavior: smooth !important;
+  -webkit-overflow-scrolling: touch !important;
+  background: transparent !important;
+}
+
+#appView #menuCarousel.premium-nav::-webkit-scrollbar{
+  display: none !important;
+}
+
+#appView #menuCarousel.premium-nav .item{
+  flex: 0 0 25% !important;
+  width: 25% !important;
+  min-width: 25% !important;
+  max-width: 25% !important;
+  aspect-ratio: 1 / 1 !important;
+  position: relative;
+  overflow: visible !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  scroll-snap-align: center !important;
+  transition: transform .18s ease, opacity .18s ease, filter .18s ease;
+}
+
+#appView #menuCarousel.premium-nav .item img{
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+  object-fit: contain !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  filter: brightness(.82) saturate(.96);
+  transition: transform .18s ease, filter .18s ease, opacity .18s ease;
+}
+
+#appView #menuCarousel.premium-nav .item:not(.active) img{
+  opacity: .92;
+}
+
+#appView #menuCarousel.premium-nav .item.active{
+  z-index: 2;
+}
+
+#appView #menuCarousel.premium-nav .item.active img{
+  transform: scale(1.06);
+  filter:
+    brightness(1.12)
+    drop-shadow(0 0 12px rgba(115,185,255,.36))
+    drop-shadow(0 0 24px rgba(79,135,255,.24));
+}
+
+#appView #menuCarousel.premium-nav .item.active::after{
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 28%;
+  width: 44%;
+  height: 3px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(92,163,255,.0), rgba(125,198,255,.92), rgba(92,163,255,.0));
+  box-shadow: 0 0 10px rgba(125,198,255,.34);
+}
+
+#appView #menuCarousel.premium-nav .item:active img{
+  transform: scale(.95);
+  filter: brightness(1.15);
+}
+
+/* início sem topo e sem rolagem */
+body.inicio-fixo{
+  overflow: hidden !important;
+}
+body.inicio-fixo #topImage{
+  display: none !important;
+}
+body.inicio-fixo #cardCentral{
+  height: calc(100vh - 122px) !important;
+  min-height: calc(100vh - 122px) !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  overflow: hidden !important;
+}
+body.inicio-fixo .opening-screen,
+body.inicio-fixo .premium-opening,
+body.inicio-fixo .opening-frame{
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+body.inicio-fixo .opening-frame{
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  overflow: hidden !important;
+}
+body.inicio-fixo .opening-image,
+body.inicio-fixo .premium-image{
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  display: block !important;
+}
+
+
+/* V39 — UI nível app premium */
+html{
+  scroll-behavior: smooth;
+}
+
+body.app-premium-ui{
+  background:
+    radial-gradient(circle at top center, rgba(66,118,255,.10) 0%, rgba(4,13,42,0) 28%),
+    linear-gradient(180deg, #07153f 0%, #0a215c 55%, #0a2a72 100%);
+}
+
+#appView{
+  perspective: 1200px;
+}
+
+#topo{
+  transform: translateZ(0);
+  will-change: transform, opacity;
+}
+
+#topImage{
+  height: clamp(112px, 15vw, 132px) !important;
+  border-bottom: 1px solid rgba(125,185,255,.10);
+  box-shadow: 0 8px 24px rgba(0,0,0,.16);
+}
+
+#topImage.top-fade-out{
+  opacity: 0;
+  transform: translateY(-12px) scale(.985);
+  filter: blur(2px);
+}
+
+#topImage.top-fade-in{
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  filter: blur(0);
+}
+
+#cardCentral{
+  transform: translateZ(0);
+  will-change: transform, opacity;
+}
+
+#cardCentral.content-fade-out{
+  opacity: 0;
+  transform: translateY(14px) scale(.985);
+  filter: blur(2px);
+}
+
+.enter-cascade{
+  opacity: 0;
+  transform: translateY(22px) scale(.982);
+  animation: enterCascadeV39 .42s cubic-bezier(.2,.8,.2,1) forwards;
+}
+
+@keyframes enterCascadeV39{
+  to{
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* painéis com sensação de app */
+.module-panel,
+.step-card,
+.config-card,
+.user-card,
+.kpi,
+.material-added,
+.material-row,
+.list-item{
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(7px);
+  background: linear-gradient(180deg, rgba(20,49,129,.72), rgba(18,44,117,.62));
+  border: 1px solid rgba(133,183,255,.16);
+  box-shadow:
+    0 14px 28px rgba(0,0,0,.18),
+    inset 0 1px 0 rgba(255,255,255,.04),
+    inset 0 0 0 1px rgba(91,152,255,.04);
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+
+.module-panel:active,
+.step-card:active,
+.config-card:active,
+.user-card:active,
+.material-row:active,
+.list-item:active{
+  transform: scale(.995);
+}
+
+/* campos com UX melhor */
+input, select, textarea, button{
+  transition: transform .14s ease, box-shadow .18s ease, border-color .18s ease, background .18s ease;
+}
+
+input:focus, select:focus, textarea:focus{
+  outline: none;
+  border-color: rgba(140,198,255,.55) !important;
+  box-shadow:
+    0 0 0 2px rgba(116,176,255,.12),
+    0 8px 20px rgba(0,0,0,.12);
+}
+
+button:active,
+.small-btn:active{
+  transform: scale(.975);
+}
+
+/* carrossel premium real */
+#appView .carousel-wrap{
+  background:
+    linear-gradient(to top, rgba(1,7,24,.98) 0%, rgba(4,17,58,.94) 58%, rgba(4,17,58,0) 100%) !important;
+  box-shadow:
+    0 -14px 32px rgba(0,0,0,.26),
+    inset 0 1px 0 rgba(140,190,255,.10) !important;
+  padding-bottom: env(safe-area-inset-bottom, 0px) !important;
+}
+
+#appView .carousel-wrap::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.22) 0%, rgba(0,0,0,0) 14%, rgba(0,0,0,0) 86%, rgba(0,0,0,.22) 100%);
+  z-index:2;
+}
+
+#appView #menuCarousel.premium-nav{
+  scroll-snap-type: x mandatory !important;
+  padding: 2px 2px 6px !important;
+}
+
+#appView #menuCarousel.premium-nav .item{
+  flex: 0 0 25% !important;
+  width: 25% !important;
+  min-width: 25% !important;
+  max-width: 25% !important;
+  transform: translateY(0) scale(.93);
+  opacity: .74;
+  filter: saturate(.92);
+  transition:
+    transform .22s cubic-bezier(.2,.8,.2,1),
+    opacity .22s ease,
+    filter .22s ease;
+}
+
+#appView #menuCarousel.premium-nav .item img{
+  filter: brightness(.78) saturate(.95);
+  transition:
+    transform .22s cubic-bezier(.2,.8,.2,1),
+    filter .22s ease,
+    opacity .22s ease;
+}
+
+#appView #menuCarousel.premium-nav .item.active{
+  transform: translateY(-4px) scale(1.07);
+  opacity: 1;
+  z-index: 3;
+  filter: saturate(1.06);
+}
+
+#appView #menuCarousel.premium-nav .item.active img{
+  filter:
+    brightness(1.16)
+    saturate(1.08)
+    drop-shadow(0 0 14px rgba(124,194,255,.42))
+    drop-shadow(0 0 28px rgba(72,128,255,.28));
+  transform: translateY(-2px) scale(1.02);
+}
+
+#appView #menuCarousel.premium-nav .item:not(.active){
+  filter: blur(.15px);
+}
+
+#appView #menuCarousel.premium-nav .item.active::after{
+  content:"";
+  position:absolute;
+  left:26%;
+  width:48%;
+  bottom:0px;
+  height:3px;
+  border-radius:999px;
+  background: linear-gradient(90deg, rgba(90,157,255,0), rgba(136,212,255,.98), rgba(90,157,255,0));
+  box-shadow: 0 0 12px rgba(136,212,255,.40);
+}
+
+#appView #menuCarousel.premium-nav .item:active{
+  transform: translateY(-1px) scale(.96) !important;
+}
+
+#appView #menuCarousel.premium-nav .item:active img{
+  filter: brightness(1.2) !important;
+}
+
+/* home/início bloqueado sem rolagem */
+body.inicio-fixo{
+  overflow: hidden !important;
+}
+
+body.inicio-fixo #cardCentral{
+  height: calc(100vh - 121px) !important;
+}
+
+/* indicador de profundidade nos cards */
+.kpi .num,
+.section-title,
+.step-head strong{
+  text-shadow: 0 1px 0 rgba(255,255,255,.03), 0 0 12px rgba(116,177,255,.10);
+}
